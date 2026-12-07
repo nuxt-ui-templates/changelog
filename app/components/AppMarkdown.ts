@@ -1,4 +1,4 @@
-import shiki from '@comark/vue/plugins/shiki'
+import shiki from '@comark/plugin-shiki'
 import emoji from '@comark/vue/plugins/emoji'
 
 // Reusable Comark renderer with the plugins the changelog relies on baked in:
